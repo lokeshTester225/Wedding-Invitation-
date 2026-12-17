@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vignesh & Harshavardhini | Wedding Invitation</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- BACKGROUND MUSIC -->
+    <!-- <audio id="weddingMusic" loop>
+        <source src="/WhatsApp Audio 2026-12-17 at 10.39.31 PM.mpeg" type="audio/mpeg">
+    </audio>
+
+    <button id="musicButton" class="music-button" onclick="toggleMusic()">
+        ♫ Play Music
+    </button> -->
+    <audio id="weddingMusic" loop>
+        <source src="/WhatsApp Audio 2026-12-17 at 10.39.31 PM.mpeg" type="audio/mpeg">
+    </audio>
+
+    <button id="musicButton" class="music-button" onclick="toggleMusic()">
+         ♫ Play Music
+    </button>
+
+    <main class="invitation">
+
+        <!-- SLIDE 1: WELCOME -->
+        <section class="page active" id="page1">
+
+            <div class="temple-frame">
+
+                <p class="small-heading">
+                    WITH THE BLESSINGS OF OUR FAMILIES
+                </p>
+
+                <div class="flower">❀</div>
+
+                <h1 class="script-title">
+                    Wedding Invitation
+                </h1>
+
+                <p class="subtitle">
+                    A beautiful beginning to forever
+                </p>
+
+                <!-- <button class="gold-button" onclick="nextPage(2)">
+                    Open Invitation
+                </button> -->
+                <button class="gold-button" onclick="startInvitation()">
+                    Open Invitation
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- SLIDE 2: COUPLE NAMES -->
+        <section class="page" id="page2">
+
+            <p class="small-heading">
+                TOGETHER WITH OUR FAMILIES
+            </p>
+
+            <div class="couple-names">
+                <h1>Vignesh</h1>
+                <span>&</span>
+                <h1>Harshavardhini </h1>
+            </div>
+
+            <p class="subtitle">
+                Invite you to celebrate their wedding
+            </p>
+
+            <div class="divider">❀ ✦ ❀</div>
+
+            <p class="body-text">
+                Two hearts, two families, one beautiful journey.
+            </p>
+
+            <button class="gold-button" onclick="nextPage(3)">
+                Continue
+            </button>
+
+        </section>
+
+
+        <!-- SLIDE 3: 3D ENVELOPE -->
+        <section class="page" id="page3">
+
+            <p class="small-heading">
+                A SPECIAL MESSAGE FOR YOU
+            </p>
+
+            <h2 class="section-title">
+                A Little Invitation
+            </h2>
+
+            <div class="envelope-area">
+
+                <div class="envelope" id="envelope" onclick="openEnvelope()">
+
+                    <div class="envelope-back"></div>
+
+                    <div class="letter">
+                        <span>You're Invited!</span>
+                        <p>Join us for our special day.</p>
+                    </div>
+
+                    <div class="envelope-front"></div>
+
+                    <div class="envelope-flap"></div>
+
+                    <div class="envelope-seal">♥</div>
+
+                </div>
+
+            </div>
+
+            <p id="envelopeMessage">
+                Tap the envelope to open your invitation
+            </p>
+
+            <button class="gold-button" onclick="nextPage(4)">
+                Continue
+            </button>
+
+        </section>
+
+
+        <!-- SLIDE 4: FIVE PHOTO GALLERY -->
+        <section class="page" id="page4">
+
+            <p class="small-heading">
+                OUR BEAUTIFUL MOMENTS
+            </p>
+
+            <h2 class="section-title">
+                Our Memories
+            </h2>
+
+            <div class="gallery">
+
+                <button class="gallery-arrow" onclick="changePhoto(-1)">
+                    ❮
+                </button>
+
+                <!-- ADD OR CHANGE YOUR PHOTOS HERE -->
+
+                <img class="gallery-photo active-photo" src="/WhatsApp Image 2026-12-15 at 10.05.21 PM.jpeg"
+                    alt="Couple photo 1">
+
+                <img class="gallery-photo" src="/WhatsApp Image 2026-12-15 at 10.08.39 PM.jpeg" alt="Couple photo 2">
+
+                <img class="gallery-photo" src="/WhatsApp Image 2026-12-15 at 10.08.48 PM.jpeg" alt="Couple photo 3">
+
+                <img class="gallery-photo" src="/WhatsApp Image 2026-12-15 at 10.09.35 PM.jpeg" alt="Couple photo 4">
+
+                <img class="gallery-photo" src="/WhatsApp Image 2026-12-15 at 10.10.13 PM.jpeg" alt="Couple photo 5">
+
+                <button class="gallery-arrow" onclick="changePhoto(1)">
+                    ❯
+                </button>
+
+            </div>
+
+            <p id="photoCounter">1 / 5</p>
+
+            <p class="body-text">
+                Every picture tells a beautiful story.
+            </p>
+
+            <button class="gold-button" onclick="nextPage(5)">
+                Continue
+            </button>
+
+        </section>
+
+
+        <!-- SLIDE 5: WEDDING AND RECEPTION DETAILS -->
+        <section class="page" id="page5">
+
+            <p class="small-heading">
+                SAVE THE DATE
+            </p>
+
+            <h2 class="section-title">
+                Our Special Day
+            </h2>
+
+            <div class="detail-card">
+
+                <div class="detail-icon">♥</div>
+
+                <h3>Wedding Reception</h3>
+
+                <p class="event-date">19 January 2027</p>
+
+                <p>Tuesday,07:00 PM onwards</p>
+
+                <p>G V R S Radha Vilvam Thirumana Mahal</p>
+
+                <p>37,7th East Main Rd, Suthanthira Ponvizha Nagar, Gandhi Nagar,Katpadi, Vellore, Tamil Nadu 632006</p>
+
+                <a class="gold-button map-button" href="https://maps.app.goo.gl/Egomnj8B9VxoDf7G7" target="_blank"
+                    rel="noopener">
+                    Wedding Location
+                </a>
+
+                <div class="divider">❀ ✦ ❀</div>
+
+                <h3>Wedding Ceremony</h3>
+
+                <p class="event-date">20 January 2027</p>
+
+                <p>04:30 AM To 06:00 AM </p>
+
+                <p>G V R S Radha Vilvam Thirumana Mahal</p>
+
+                <p>37,7th East Main Rd, Suthanthira Ponvizha Nagar, Gandhi Nagar,Katpadi, Vellore, Tamil Nadu 632006</p>
+
+                <a class="gold-button map-button" href="https://maps.app.goo.gl/Egomnj8B9VxoDf7G7" target="_blank"
+                    rel="noopener">
+                    Reception Location
+                </a>
+
+            </div>
+
+            <button class="gold-button" onclick="nextPage(6)">
+                Continue
+            </button>
+
+        </section>
+
+
+        <!-- SLIDE 6: COUNTDOWN -->
+        <section class="page" id="page6">
+
+            <p class="small-heading">
+                THE COUNTDOWN BEGINS
+            </p>
+
+            <h2 class="section-title">
+                Until We Say I Do
+            </h2>
+
+            <div class="countdown">
+
+                <div>
+                    <strong id="days">0</strong>
+                    <span>Days</span>
+                </div>
+
+                <div>
+                    <strong id="hours">0</strong>
+                    <span>Hours</span>
+                </div>
+
+                <div>
+                    <strong id="minutes">0</strong>
+                    <span>Minutes</span>
+                </div>
+
+                <div>
+                    <strong id="seconds">0</strong>
+                    <span>Seconds</span>
+                </div>
+
+            </div>
+
+            <div class="calendar-card">
+
+                <h3>January 2027</h3>
+
+                <div class="calendar-grid" id="calendar"></div>
+
+            </div>
+
+            <button class="gold-button" onclick="nextPage(7)">
+                Continue
+            </button>
+
+        </section>
+
+
+        <!-- SLIDE 7: FINAL THANK YOU -->
+        <section class="page" id="page7">
+
+            <div class="flower">❀</div>
+
+            <h1 class="script-title">
+                Thank You!
+            </h1>
+
+            <h2 class="couple-final">
+                Vignesh & Harshavardhini
+            </h2>
+
+            <p class="body-text">
+                Your presence and blessings will make our celebration
+                even more special.
+            </p>
+
+            <div class="divider">❀ ✦ ❀</div>
+
+            <p class="designer-heading">
+                Designed With Love By
+            </p>
+
+            <!-- EDIT YOUR DESIGNER DETAILS HERE -->
+
+            Contact Me For Your Wedding Invitation Design
+            <h3 class="designer-name">
+                LOKESH
+            </h3>
+            <DIV>
+                
+                <a class="designer-email" href="mailto:yourmail@example.com">
+                LOKESHDP225@GMAIL.com
+            </a>
+
+            </DIV>
+            
+            <p class="footer-text">
+                Made with love ♥
+            </p>
+
+            <button class="gold-button" onclick="restartInvitation()">
+                View Again
+            </button>
+
+        </section>
+
+
+        <!-- PREVIOUS / PAGE NUMBER -->
+        <div class="navigation">
+
+            <button id="previousButton" onclick="previousPage()">
+                ← Previous
+            </button>
+
+            <span id="pageNumber">1 / 7</span>
+
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
