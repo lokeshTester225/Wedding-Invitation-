@@ -130,8 +130,8 @@ body {
   align-items: center;
   font-family: 'Great Vibes', cursive;
   color: var(--wine);
-  font-size: 44px;
-  line-height: 1.1;
+  font-size: 30px;
+  line-height: 0.9;
 }
 
 .couple-names span {
@@ -146,21 +146,8 @@ body {
   margin: 25px;
 }
 
-/* MUSIC BUTTON
+/* /* MUSIC BUTTON  */
 
-.music-button {
-  position: fixed;
-  right: 18px;
-  top: 18px;
-  z-index: 20;
-  background: var(--wine);
-  color: white;
-  border: 1px solid var(--gold);
-  border-radius: 30px;
-  padding: 10px 17px;
-  cursor: pointer;
-  font-family: inherit;
-} */
 .music-button {
   position: fixed;
   right: 18px;
@@ -284,7 +271,7 @@ body {
 
 .gallery-photo {
   display: none;
-  width: 100%;
+  width: 70%;
   height: 330px;
   object-fit: cover;
   border: 5px solid white;
