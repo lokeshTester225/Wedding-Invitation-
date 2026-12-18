@@ -176,7 +176,7 @@ function changePhoto(direction) {
 // EDIT YOUR WEDDING DATE HERE
 
 const weddingDate =
-  new Date("2027-01-20T18:00:00+04:30").getTime();
+  new Date("2027-01-20T03:30:00+04:30").getTime();
 
 function updateCountdown() {
 
